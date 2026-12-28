@@ -1,5 +1,5 @@
 
-Web エンジニア [ポートフォリオ](https://sorag20.github.io/)
+software enginner [portfolio](https://sorag20.github.io/)
 
 #### Skills
 
